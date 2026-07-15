@@ -1,8 +1,9 @@
 [project]
 name = "facile-lint"
 version = "0.1.0"
-description = "Add your description here"
+description = "Le linter du FALC : scoring et assistant de conversion pour des textes Facile À Lire et à Comprendre"
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "Pierre-Sylvain Augereau", email = "ps.augereau@gmail.com" }
 ]

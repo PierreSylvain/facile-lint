@@ -27,7 +27,8 @@ Le cadrage complet est dans `Cadrage_Assistant_FALC.docx` (v2). Le lire avant to
 
 ## Points de vigilance
 
-- « FALC » est une marque qualité gérée par l'Unapei → nom de projet neutre, mention « non affilié », vérifier les conditions d'usage de la grille avant publication.
+- « FALC » est une marque qualité gérée par l'Unapei → nom de projet neutre (repo GitHub : `facile-lint`), mention « non affilié » (voir README).
+- **Licence de la grille (confirmée)** : CC BY-SA 4.0, Unapei/Koena, fondée sur le projet européen Pathways (https://easy-to-read.eu/fr/). `data/rules.yaml` (œuvre dérivée) est donc distribué sous la même licence CC BY-SA 4.0 — voir `data/LICENSE`. Le code du projet est en MIT (`LICENSE` racine).
 - Jamais présenter une sortie comme « FALC validé » sans relecture humaine.
 - Vérifier la fidélité au sens (entailment original ↔ simplifié) ; diff obligatoire.
 - Qualité SLM < modèles frontière → maximiser le déterministe, éval comparative, LoRA envisageable en v3.

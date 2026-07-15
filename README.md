@@ -107,6 +107,11 @@ tests/
 
 ## Licence
 
-À définir avant la publication. La grille Unapei reproduite dans `data/`
-reste soumise à ses propres conditions d'usage (à vérifier avant diffusion
-plus large).
+Licence double, par dossier :
+
+- **Code** (`src/`, `tests/`, `scripts/`) : [MIT](LICENSE).
+- **Données** (`data/`) : la grille d'autoévaluation Unapei/Koena et ses
+  dérivés (dont `data/rules.yaml`) sont sous licence
+  [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr),
+  fondée sur une œuvre du projet européen [Pathways](https://easy-to-read.eu/fr/).
+  Détails et attribution complète : [`data/LICENSE`](data/LICENSE).

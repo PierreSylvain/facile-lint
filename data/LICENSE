@@ -1,0 +1,33 @@
+Licence des données de ce dossier — CC BY-SA 4.0
+==================================================
+
+S'applique à :
+- grille_unapei.xlsx
+- explication_grille.pdf
+- rules.yaml (œuvre dérivée : les champs `texte`, `aide` et les métadonnées
+  de priorité/pondération de chaque règle proviennent directement de
+  grille_unapei.xlsx ; les champs `famille`, `automatisable_mvp` et
+  `methode_verification` sont un ajout original de ce projet)
+
+Ces fichiers reproduisent ou dérivent de la grille d'autoévaluation des
+documents FALC, mise à disposition par l'Unapei et Koena selon les termes de
+la licence Creative Commons Attribution – Partage dans les Mêmes Conditions
+4.0 International (CC BY-SA 4.0) :
+
+    https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+
+Ce document est fondé sur une œuvre issue du projet européen Pathways,
+disponible sur https://easy-to-read.eu/fr/.
+
+Conformément à la clause "partage dans les mêmes conditions", `rules.yaml`
+(œuvre dérivée) est distribué sous la même licence CC BY-SA 4.0. Le code
+source du projet (`src/`, `tests/`, `scripts/`), lui, est distribué sous
+licence MIT — voir le fichier `LICENSE` à la racine du dépôt.
+
+Attribution : Unapei / Koena, sur la base du projet européen Pathways.
+Source : https://www.unapei.org/wp-content/uploads/2020/01/liste_verification-falc-score_v2020-01-14-1.xlsx
+
+Toute autorisation au-delà du champ de cette licence peut être demandée
+auprès de l'Unapei : https://www.unapei.org/nous-contacter/
+
+Ce projet n'est pas affilié à l'Unapei.
