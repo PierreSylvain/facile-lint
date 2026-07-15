@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 
-from falc_rules.models import FalcDocument, Rule, RuleResult, Statut
+from facile_lint.models import FalcDocument, Rule, RuleResult, Statut
 
 POLICES_SANS_EMPATTEMENT_ACCEPTEES = frozenset({"arial", "verdana", "tahoma"})
 TAILLE_POLICE_MIN_PT = 14.0

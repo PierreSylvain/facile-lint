@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-from falc_rules.models import Famille, Rule
+from facile_lint.models import Famille, Rule
 
 DEFAULT_SPEC_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "rules.yaml"
 

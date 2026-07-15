@@ -1,7 +1,7 @@
-from falc_rules.engine import document_depuis_texte, evaluate_document
-from falc_rules.models import Statut
-from falc_rules.spec import load_spec_cached
-from falc_rules.text_checks import TEXT_CHECKS
+from facile_lint.engine import document_depuis_texte, evaluate_document
+from facile_lint.models import Statut
+from facile_lint.spec import load_spec_cached
+from facile_lint.text_checks import TEXT_CHECKS
 
 SPEC = load_spec_cached()
 

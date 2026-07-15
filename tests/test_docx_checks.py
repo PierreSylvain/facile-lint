@@ -1,8 +1,8 @@
 import pytest
 
-from falc_rules.docx_checks import DOCX_CHECKS
-from falc_rules.models import FalcDocument, Paragraphe, SectionMiseEnPage, Statut
-from falc_rules.spec import load_spec_cached
+from facile_lint.docx_checks import DOCX_CHECKS
+from facile_lint.models import FalcDocument, Paragraphe, SectionMiseEnPage, Statut
+from facile_lint.spec import load_spec_cached
 
 SPEC = load_spec_cached()
 

@@ -1,8 +1,8 @@
 import pytest
 
-from falc_rules.models import FalcDocument, Statut
-from falc_rules.spec import load_spec_cached
-from falc_rules.text_checks import TEXT_CHECKS, split_sentences, split_words
+from facile_lint.models import FalcDocument, Statut
+from facile_lint.spec import load_spec_cached
+from facile_lint.text_checks import TEXT_CHECKS, split_sentences, split_words
 
 SPEC = load_spec_cached()
 

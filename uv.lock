@@ -21,7 +21,7 @@ wheels = [
 ]
 
 [[package]]
-name = "falc-rules"
+name = "facile-lint"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

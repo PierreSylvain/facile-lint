@@ -42,7 +42,7 @@ Le cadrage complet est dans `Cadrage_Assistant_FALC.docx` (v2). Le lire avant to
 
 ## État d'avancement
 
-- **Week-end 1 (terminé)** : grille Unapei (57 critères) formalisée en spécification exécutable `data/rules.yaml` (généré par `scripts/build_rules_spec.py` depuis `data/grille_unapei.xlsx`), classée par famille (32 déterministe / 22 sémantique / 3 humaine). Moteur déterministe testé unitairement dans `src/falc_rules/` (lib `falc-rules`, projet géré avec `uv`) : `text_checks.py` (19 règles sur texte brut), `docx_checks.py` (11 règles de mise en forme .docx), `engine.py` (`evaluate_document`, reproduit la formule de score officielle — poids 6/4/2, gestion "Pas concerné"/non-automatisable, note/20, seuil 80 %). 119 tests passent (`uv run pytest`).
+- **Week-end 1 (terminé)** : grille Unapei (57 critères) formalisée en spécification exécutable `data/rules.yaml` (généré par `scripts/build_rules_spec.py` depuis `data/grille_unapei.xlsx`), classée par famille (32 déterministe / 22 sémantique / 3 humaine). Moteur déterministe testé unitairement dans `src/facile_lint/` (lib `facile-lint`, projet géré avec `uv`) : `text_checks.py` (19 règles sur texte brut), `docx_checks.py` (11 règles de mise en forme .docx), `engine.py` (`evaluate_document`, reproduit la formule de score officielle — poids 6/4/2, gestion "Pas concerné"/non-automatisable, note/20, seuil 80 %). 119 tests passent (`uv run pytest`).
 - Règles sémantiques (LLM-juge) et humaines (ex. CI1, la règle d'or) sont recensées dans la spec mais pas encore évaluées : elles remontent en `regles_non_automatisables` dans le rapport.
 - 11 règles (essentiellement Illustrations I3-I8, nécessitant une analyse d'image) sont marquées `automatisable_mvp: false`.
 

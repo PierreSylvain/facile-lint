@@ -20,10 +20,10 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from falc_rules.docx_checks import DOCX_CHECKS
-from falc_rules.models import FalcDocument, RuleResult, ScoreReport, SousScore, Statut
-from falc_rules.spec import RulesSpec, load_spec_cached
-from falc_rules.text_checks import TEXT_CHECKS
+from facile_lint.docx_checks import DOCX_CHECKS
+from facile_lint.models import FalcDocument, RuleResult, ScoreReport, SousScore, Statut
+from facile_lint.spec import RulesSpec, load_spec_cached
+from facile_lint.text_checks import TEXT_CHECKS
 
 ALL_CHECKS = {**TEXT_CHECKS, **DOCX_CHECKS}
 

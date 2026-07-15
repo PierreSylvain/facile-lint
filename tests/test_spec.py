@@ -1,5 +1,5 @@
-from falc_rules.models import Famille
-from falc_rules.spec import load_spec_cached
+from facile_lint.models import Famille
+from facile_lint.spec import load_spec_cached
 
 
 def test_charge_57_regles():
