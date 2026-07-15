@@ -1,0 +1,896 @@
+meta:
+  source: https://www.unapei.org/wp-content/uploads/2020/01/liste_verification-falc-score_v2020-01-14-1.xlsx
+  version_grille: '2020-01-14'
+  nb_regles: 57
+  avertissement: Non affilié à l'Unapei. Grille reproduite à des fins de vérification outillée ; un score
+    élevé ne remplace jamais la relecture par des personnes en situation de handicap intellectuel (règle
+    d'or du FALC, cf. critère CI1).
+  scoring:
+    description: 'Reproduction de la formule officielle du classeur Excel (feuille ''calculs ne pas toucher'')
+      : chaque règle répondue ''Oui'' rapporte son poids (6/4/2 points selon la priorité +++/++/+), chaque
+      règle répondue ''Non'' rapporte 0. Les règles répondues ''Pas concerné'' (autorisé uniquement pour
+      certaines règles CPM et I) sont retirées du score maximal possible plutôt que comptées comme des
+      échecs.'
+    score_max_total: 180
+    seuil_falc_pourcentage: 80
+    note_sur: 20
+regles:
+- id: CI1
+  numero_ordre: 1
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Les personnes handicapées intellectuelles ont-elles été impliquées dans l'écriture ?
+  aide: 'Les personnes handicapées intellectuelles peuvent être impliquées à toutes les étapes de l''écriture
+    : choix du sujet, relecture et écriture. Elles doivent être au minimum impliquées à la relecture pour
+    vérifier la bonne compréhension des messages. Vous ferez figurer sur le document "relecture réalisée
+    par des personnes handicapées de la structure XXX". Nous vous conseillons de conserver une trace des
+    scéances de relecture, par exemple les feuilles d''émargement.'
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: humaine
+  automatisable_mvp: false
+  methode_verification: 'Déclaratif : implication de personnes handicapées intellectuelles dans l''écriture
+    ou la relecture. Non vérifiable automatiquement ; à documenter par le transcripteur et affiché comme
+    étape obligatoire dans le rapport.'
+  correspondance_wcag_rgaa: null
+- id: CI2
+  numero_ordre: 2
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: 'L''auteur donne-t-il toutes les informations nécessaires : à qui s''adresse le document, de
+    quoi parle-t-il... ?'
+  aide: Le texte du document doit répondre à des objectifs clairs, et peu nombreux. Le document doit s'adresser
+    à un public cible précis. Il faut définir cela avant de rédiger afin de bien choisir les bonnes informations
+    du document.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : le texte précise-t-il clairement son public cible et son objet ?'
+  correspondance_wcag_rgaa: null
+- id: CI3
+  numero_ordre: 3
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Donner trop d'informations peut créer la confusion. Il ne faut donner que les informations importantes.
+    Ce critère est-il respecté ?
+  aide: Il est important de bien décider du niveau de détail attendu.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : le texte évite-t-il la surcharge d''informations non essentielles
+    ?'
+  correspondance_wcag_rgaa: null
+- id: CI4
+  numero_ordre: 4
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Les informations sont-elles placées dans un ordre facile à suivre et à comprendre ?
+  aide: Il faut respecter un ordre logique et chronologique.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les informations suivent-elles un ordre logique/chronologique ?'
+  correspondance_wcag_rgaa: null
+- id: CI5
+  numero_ordre: 5
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: L'information principale est-elle facile à trouver ?
+  aide: Vous devez placer les informations principales en début de document. Vous pouvez aussi mettre
+    les informations principales en gras.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : l''information principale est-elle repérable rapidement (placée en
+    début de document ou mise en avant) ?'
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 2.4.1, 3.2.3 RGAA : 12.10 et 12.11'
+- id: CI6
+  numero_ordre: 6
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Les informations qui parlent de la même chose sont-elles regroupées ensemble ?
+  aide: Vous devez regrouper les informations sur un même sujet dans le même paragraphe .
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les informations sur un même sujet sont-elles regroupées dans un même
+    paragraphe ?'
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 1.3.1 RGAA : 11.5'
+- id: CI7
+  numero_ordre: 7
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Les titres sont-ils clairs et faciles à comprendre ?
+  aide: Un titre doit annoncer clairement ce qu'il y a dans le document et avoir du sens. Il faut éviter
+    les titres généralistes.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les titres annoncent-ils clairement le contenu qui suit ?'
+  correspondance_wcag_rgaa: 'WCAG : SC 2.4.6 RGAA : –'
+- id: CI8
+  numero_ordre: 8
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Les informations importantes sont-elles répétées ?
+  aide: En fonction de la longueur du document, il faut identifier les informations importantes.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les informations importantes sont-elles répétées si le document est
+    long ?'
+  correspondance_wcag_rgaa: null
+- id: CI9
+  numero_ordre: 9
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: Essayer de ne pas utiliser trop de sous-titres ou de points comme par exemple 1.2.1. Ce critère
+    est-il respecté ?
+  aide: Il est conseillé de limiter les niveau de sous-titres à 2 niveaux. Au-delà les lecteurs auront
+    du mal à se repérer.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: 'Comptage des niveaux de titres/numérotation hiérarchique (ex. 1.2.1) : signale
+    une profondeur supérieure à 2 niveaux.'
+  correspondance_wcag_rgaa: null
+- id: CI10
+  numero_ordre: 10
+  categorie: CI
+  categorie_libelle: Choix de l'information
+  texte: À part pour citer ses sources, il ne faut pas utiliser de notes de bas de page. Ce critère est-il
+    respecté ?
+  aide: Les notes de bas de page interrompent le fil de la lecture. Si l'information est importante, il
+    faut l'intégrer dans la phrase. Cette règle ne concerne pas les sources dont on peut se passer dans
+    le fil de la lecture.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection d'appels de note de bas de page (ex. notes .docx, appels numérotés du
+    type [1]) hors citations de sources.
+  correspondance_wcag_rgaa: null
+- id: CPM1
+  numero_ordre: 11
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les phrases sont-elles courtes ?
+  aide: On peut utiliser la forme « sujet-verbe-complément. »
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: 'Longueur des phrases (nombre de mots) comparée à un seuil (défaut : 15 mots).'
+  correspondance_wcag_rgaa: null
+- id: CPM2
+  numero_ordre: 12
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les mots sont-ils faciles à comprendre ?
+  aide: Il faut utiliser des mots simples et compris par les personnes cibles.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: LLM-juge, complété par un indicateur lexical (longueur moyenne des mots).
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.5 (niveau de lecture) RGAA : 13.14'
+- id: CPM3
+  numero_ordre: 13
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les mots difficiles sont-ils clairement expliqués lorsque vous les utilisez ?
+  aide: Si des mots difficiles sont utilisés, il faut donner une explication simple dès la première utilisation.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : chaque mot difficile est-il expliqué dès sa première utilisation ?'
+  correspondance_wcag_rgaa: 'WCAG : 3.1.3 (mots rares) RGAA : 13.9, 13.10'
+- id: CPM4
+  numero_ordre: 14
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les mots difficiles sont-ils expliqués plus d'une fois ?
+  aide: En fonction de la longueur du document, il est important de répéter les explications des mots
+    difficiles.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les explications de mots difficiles sont-elles répétées si le document
+    est long ?'
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.5 (niveau de lecture) et 3.1.3 (mots
+    rares) RGAA : 13.14'
+- id: CPM5
+  numero_ordre: 15
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Le langage utilisé est-il le plus adapté aux personnes qui vont utiliser l'information ?
+  aide: Pour l'information à destination des adultes, il faut utiliser un langage pour adulte et non un
+    langage pour enfant.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : le registre de langue est-il adapté à un public adulte ?'
+  correspondance_wcag_rgaa: null
+- id: CPM6
+  numero_ordre: 16
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Le même mot est-il utilisé tout au long du document pour décrire la même chose ?
+  aide: Il est possible d'utiliser des répétitions avec le Facile à lire et à comprendre.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : cohérence terminologique (le même mot désigne-t-il toujours la même
+    chose) ?'
+  correspondance_wcag_rgaa: null
+- id: CPM7
+  numero_ordre: 17
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il ne faut pas utiliser des idées difficiles et abstraites comme les métaphores. Ce critère est-il
+    respecté ?
+  aide: 'Evitez par exemple des tournures telles que : il pleut des corde, faire un tour de table ou encore
+    avoir le cœur sur la main.'
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : détection de métaphores ou tournures figurées/abstraites.'
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.5 (niveau de lecture) RGAA : 13.14'
+- id: CPM8
+  numero_ordre: 18
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il ne faut pas utiliser de mots peu connus dans une langue étrangère. Ce critère est-il respecté
+    ?
+  aide: 'Evitez d''utiliser des anglissismes : meeting, overbooké, geek…'
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection lexicale via une liste d'anglicismes/mots étrangers courants.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.5 (niveau de lecture), 3.1.6 (prononciation)
+    RGAA : 13.13, 13.14'
+- id: CPM9
+  numero_ordre: 19
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il ne faut pas utiliser de mots contractés, type texto. Ce critère est-il respecté ?
+  aide: JTM = Je t'aime, Koi29 = Quoi de neuf ?
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de mots contractés/langage texto via une liste d'abréviations SMS connues
+    et des motifs (chiffres intégrés aux mots).
+  correspondance_wcag_rgaa: 'Pathways : – Correspondance partielle WCAG : 3.1.4 (abréviations) RGAA :
+    13.11'
+- id: CPM10
+  numero_ordre: 20
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: L'auteur s'adresse-t-il directement aux personnes à qui sont destinées les informations ?
+  aide: Il est plus facile d'impliquer le lecteur quand on s'adresse directement à lui, en utilisant le
+    "vous" par exemple.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Comptage des marques d'adresse directe au lecteur ('vous').
+  correspondance_wcag_rgaa: 'Pathways : RG 15 p.11'
+- id: CPM11
+  numero_ordre: 21
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Est-ce qu'on repère facilement à qui ou à quoi correspondent les pronoms ?
+  aide: Il faut pouvoir repérer immédiatement à quoi fait référence le pronom.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les pronoms sont-ils immédiatement rattachables à leur référent ?'
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.5 (niveau de lecture) RGAA : 13.14'
+- id: CPM12
+  numero_ordre: 22
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Des phrases positives plutôt que négatives sont-elles utilisées chaque fois que possible ?
+  aide: Les tournures négatives sont parfois compliquées à comprendre, attention donc à ne pas les multiplier
+    car cela crée de la confusion.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection des tournures négatives (ne...pas, aucun, jamais, sans...) rapportée
+    au nombre de phrases.
+  correspondance_wcag_rgaa: null
+- id: CPM13
+  numero_ordre: 23
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: La voix active est-elle utilisée à la place de la voix passive chaque fois que cela est possible
+    ?
+  aide: 'La voix active permet de faciliter la compréhension. Nous vous conseillons de privilégier les
+    temps faciles à comprendre : le présent, le passé composé et le futur simple. Par exemple, dites "Le
+    médecin vous enverra une lettre" plutôt que "Vous recevrez une lettre envoyée par le médecin".'
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Heuristique de détection de la voix passive (auxiliaire être + participe passé).
+  correspondance_wcag_rgaa: null
+- id: CPM14
+  numero_ordre: 24
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: La ponctuation est-elle simple ?
+  aide: Une ponctuation simple va avec des phrases courtes. Par exemple, il faut éviter les points-virgules
+    et les parenthèses.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: 'Détection de ponctuation complexe : point-virgule, parenthèses.'
+  correspondance_wcag_rgaa: null
+- id: CPM15
+  numero_ordre: 25
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Des puces ou des numéros sont-ils utilisées à la place de listes de mots séparés par des virgules
+    ?
+  aide: 'Les puces sont plus lisibles et permettent d''aérer le texte. Par exemple, écrivez : Les buts
+    de la réunion sont : - se rencontrer, - apprendre de nouvelles choses - découvrir de nouveaux outils.'
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection d'énumérations à virgules (>= 3 éléments dans une phrase) qui devraient
+    être présentées en liste à puces.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : SC 1.3.1 RGAA : 9.3'
+- id: CPM16
+  numero_ordre: 26
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les nombres sont-ils écrits en chiffres (1,2,3) et non en lettres ?
+  aide: 'Vous devez écrire : 5 paires de gants et non cinq paires de gants.'
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection des nombres écrits en toutes lettres (liste des mots-nombres français).
+  correspondance_wcag_rgaa: null
+- id: CPM17
+  numero_ordre: 27
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il faut éviter d'utiliser des sigles ou les expliquer lorsqu'on les utilise. Ce critère est-il
+    respecté ?
+  aide: Privilégiez toujours les mots entiers. Si ce n'est pas possible, il faut utiliser les initiales
+    et les expliquer. Par exemple, si vous écrivez "UE", expliquez que cela signifie "Union européenne".
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de sigles (suites de majuscules) sans expansion explicative à proximité.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 3.1.4 (abréviations) RGAA : 9.4 et 9.5'
+- id: CPM18
+  numero_ordre: 28
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il ne faut pas utiliser d'abréviations. Ce critère est-il respecté ?
+  aide: Il faut éviter d'utiliser des abréviations. Par exemple, "c'est-à-dire" peut s'écrire en "c.-à-d.",
+    et il vaut mieux écrire docteur plutôt que "Dr".
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection d'abréviations courantes (liste fermée + points d'abréviation).
+  correspondance_wcag_rgaa: null
+- id: CPM19
+  numero_ordre: 29
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Les dates sont-elles écrites en toutes lettres ?
+  aide: Pour les dates, la correspondance entre le nom du mois et son numéro, par exemple septembre et
+    09 n'est pas toujours simple à comprendre. Il vaut mieux écrire la date en entier par exemple mardi
+    12 septembre 2018.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de dates au format numérique (jj/mm/aaaa) plutôt qu'en toutes lettres.
+  correspondance_wcag_rgaa: null
+- id: CPM20
+  numero_ordre: 30
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il faut limiter l'usage des pourcentages ou des grands nombres et toujours les expliciter. Ce
+    critère est-il respecté ?
+  aide: A la place des pourcentages et des grands nombres, ou pour les expliciter, utiliser des mots comme
+    "peu de", beaucoup de".
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de pourcentages et de grands nombres non explicités.
+  correspondance_wcag_rgaa: null
+- id: CPM21
+  numero_ordre: 31
+  categorie: CPM
+  categorie_libelle: Construction des phrases et choix des mots
+  texte: Il ne faut pas utiliser de caractères spéciaux. Ce critère est-il respecté ?
+  aide: 'Exemples de caractères spéciaux à ne plus utiliser : &, <, ?, #'
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: 'Détection de caractères spéciaux interdits (&, <, ?, #, ...).'
+  correspondance_wcag_rgaa: null
+- id: I1
+  numero_ordre: 32
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Y a-t-il des exemples pour illustrer les idées complexes ?
+  aide: Un bon exemple est souvent plus parlant qu'un long discours.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : présence d''exemples concrets pour illustrer les idées complexes (texte,
+    indépendant des images).'
+  correspondance_wcag_rgaa: null
+- id: I2
+  numero_ordre: 33
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Les exemples sont-ils au maximum tirés de la vie quotidienne ?
+  aide: Les personnes handicapées ont besoin de faire des liens avec ce qu'elles connaissent. Il est important
+    de pouvoir s'appuyer sur leur vécu pour faciliter leur compréhension.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: semantique
+  automatisable_mvp: true
+  methode_verification: 'LLM-juge : les exemples sont-ils tirés de la vie quotidienne ?'
+  correspondance_wcag_rgaa: null
+- id: I3
+  numero_ordre: 34
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Y a-t-il des images pour aider les gens à comprendre de quoi parle le texte ?
+  aide: Les images ne remplacent pas le texte mais sont là pour aider à la compréhension et faciliter
+    la mémorisation.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image (présence/pertinence des illustrations) — hors périmètre
+    MVP texte/.docx, prévu en v2 (modèle multimodal).
+  correspondance_wcag_rgaa: null
+- id: I4
+  numero_ordre: 35
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Les images sont-elles adaptées aux personnes concernées ?
+  aide: Il ne faut pas utiliser des images enfantines pour illustrer des documents à destionation d'un
+    public adulte.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image (caractère adulte/enfantin) — hors périmètre MVP.
+  correspondance_wcag_rgaa: null
+- id: I5
+  numero_ordre: 36
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Les images sont-elles claires, faciles à comprendre et en lien avec le texte?
+  aide: Les images doivent toujours soutenir la comréhension du texte. Ne mettez as des illustration de
+    décor.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image (clarté, lien avec le texte) — hors périmètre MVP.
+  correspondance_wcag_rgaa: null
+- id: I6
+  numero_ordre: 37
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: Le même style d'images est-il utilisé tout au long du document ?
+  aide: Il faut éviter de mélanger différents styles d'images dans le même document. Si vous décidez d'utiliser
+    des photos, il faut utiliser des photos dans tout le document.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image (cohérence de style sur le document) — hors périmètre
+    MVP.
+  correspondance_wcag_rgaa: null
+- id: I7
+  numero_ordre: 38
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: La même image est-elle utilisée pour décrire la même chose tout au long du document ?
+  aide: Comme our les mots une image fait référence à une seule idée.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image (réutilisation cohérente d'une image par idée) —
+    hors périmètre MVP.
+  correspondance_wcag_rgaa: null
+- id: I8
+  numero_ordre: 39
+  categorie: I
+  categorie_libelle: Illustrations
+  texte: On peut utiliser des graphiques et des tableaux simples et légendés. Ce critère est-il respecté
+    ?
+  aide: Un graphique ou un tableau peuvent parfois éviter un long discours et expliquer les choses mieux
+    qu'un texte. Il faut cependant que le graphique soit simple et expliqué.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: true
+  famille: semantique
+  automatisable_mvp: false
+  methode_verification: Nécessite une analyse d'image/tableau (simplicité, légende) — hors périmètre MVP.
+  correspondance_wcag_rgaa: null
+- id: MP1
+  numero_ordre: 40
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas utiliser d'arrière-plan car cela rend le texte difficile à lire. Ce critère est-il
+    respecté ?
+  aide: Il faut éviter tout ce qui peut gêner la concentration du lecteur.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: false
+  methode_verification: Détection d'un arrière-plan de page — nécessite l'analyse des couleurs/images
+    de fond de section, différé (v2).
+  correspondance_wcag_rgaa: 'Correspondance étendue WCAG : 1.4.8, 2.2.2 RGAA : 10.8 (personnalisation),
+    3.3 et 3.4 (contrastes), 13.17 (contenus en mouvement ou clignotant)'
+- id: MP2
+  numero_ordre: 41
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Le style de l'écriture est-il clair et facile à lire ?
+  aide: Il faut choisir une police bâton sans empattement, pas trop serrée. Privilégier les polices comme
+    TAHOMA, ARIAL ou VERDANA. Il ne faut pas utiliser d'italique, ou de souligné.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Police sans empattement (ex. Tahoma/Arial/Verdana) et absence d'italique/souligné
+    — métadonnées de mise en forme .docx.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : 1.4.8 RGAA : 10.8 (personnalisation)'
+- id: MP3
+  numero_ordre: 42
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: L'écriture est-elle assez grande ?
+  aide: Il faut utiliser une police équivalente à ARIAL 14.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Taille de police >= 14 pt — métadonnées .docx.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : SC 1.4.8 (présentation visuelle) RGAA : 10.10'
+- id: MP4
+  numero_ordre: 43
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Y a-t-il uniquement un type d'écriture dans le texte ?
+  aide: Il faut n'utiliser qu'une seule police simple. On pourra néanmoins jouer sur les tailles et le
+    gras.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Une seule police utilisée dans tout le document — métadonnées .docx.
+  correspondance_wcag_rgaa: null
+- id: MP5
+  numero_ordre: 44
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas écrire de mots entiers en capitales en dehors de titres courts. Ce critère est-il
+    respecté ?
+  aide: L'écriture en majuscules fatigue les yeux.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de mots entiers en majuscules en dehors des titres courts.
+  correspondance_wcag_rgaa: null
+- id: MP6
+  numero_ordre: 45
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Si des couleurs sont utilisées, un contraste minimum entre chaque couleur est-il respecté ?
+  aide: Il faut respecter un contraste de 70 % entre 2 couleurs. Il ne faut pas oublier que les documents
+    peuvent être photocopiés ou imprimés en niveaux de gris.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: false
+  methode_verification: Contraste minimal entre couleurs — nécessite l'analyse des couleurs de mise en
+    forme, différé (v2).
+  correspondance_wcag_rgaa: 'WCAG : 1.4.3, 1.4.6 RGAA : 3.3, 3.4 et 10.6'
+- id: MP7
+  numero_ordre: 46
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas utiliser de chiffres romains. Ce critère est-il respecté ?
+  aide: Les chiffres romains, comme VI, IX ou XVI, sont difficiles à lire.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de chiffres romains par expression régulière.
+  correspondance_wcag_rgaa: null
+- id: MP8
+  numero_ordre: 47
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Les nouvelles phrases commencent‑elles toujours sur une nouvelle ligne ?
+  aide: null
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Vérification qu'une nouvelle phrase commence sur une nouvelle ligne (comparaison
+    segmentation en phrases vs. retours à la ligne).
+  correspondance_wcag_rgaa: null
+- id: MP9
+  numero_ordre: 48
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas couper les mots sur 2 lignes. Ce critère est-il respecté ?
+  aide: Les césures rendent la lecture difficile.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection de coupures de mots en fin de ligne (traits d'union suivis d'un saut
+    de ligne).
+  correspondance_wcag_rgaa: null
+- id: MP10
+  numero_ordre: 49
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: La première ligne des paragraphes est-elle bien alignée au reste du texte ?
+  aide: Ne faites pas de retrait au début de chaque paragraphe
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Absence de retrait de première ligne de paragraphe — métadonnées .docx.
+  correspondance_wcag_rgaa: null
+- id: MP11
+  numero_ordre: 50
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Le texte est-il aligné à gauche ?
+  aide: N'utilisez pas les options de texte "aligné à droite", ou "centré" en dehors de titres courts.
+    Ne justifiez pas vos textes.
+  priorite: ++
+  priorite_libelle: très importante
+  poids: 4
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Alignement à gauche des paragraphes — métadonnées .docx.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : SC 1.4.8 RGAA : 10.9'
+- id: MP12
+  numero_ordre: 51
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas mettre trop de texte sur une même page. Ce critère est-il respecté ?
+  aide: Un texte aéré donne plus envie et facilite la compréhension.
+  priorite: +++
+  priorite_libelle: prioritaire
+  poids: 6
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Estimation de la densité de texte par page (nombre de mots rapporté au nombre
+    de pages estimé).
+  correspondance_wcag_rgaa: null
+- id: MP13
+  numero_ordre: 52
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Il ne faut pas écrire en colonnes. Ce critère est-il respecté ?
+  aide: La lecture en colonnes est source d'erreurs et de perte de concentration.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection d'une mise en page en colonnes — métadonnées de section .docx.
+  correspondance_wcag_rgaa: null
+- id: MP14
+  numero_ordre: 53
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Les marges sont-elles larges et aérées ?
+  aide: A titre indicatif, les marges d'un document sous Word peuvent être de 2 ou 2,5 cm au minimum (haut,
+    bas, droite et gauche).
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Marges >= 2 cm — métadonnées de section .docx.
+  correspondance_wcag_rgaa: null
+- id: MP15
+  numero_ordre: 54
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Le format est-il facile à lire, à manipuler et à photocopier ?
+  aide: Il faut toujours penser à l'usage qui sera fait du document. Un document peut mieux être diffusé
+    s'il est facile à photocopier et dans un format facile à manipuler.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: humaine
+  automatisable_mvp: false
+  methode_verification: Appréciation globale du format (facilité de manipulation/photocopie) — jugement
+    contextuel, non automatisable.
+  correspondance_wcag_rgaa: null
+- id: MP16
+  numero_ordre: 55
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Si votre document fait plusieurs pages, les pages sont-elles numérotées ?
+  aide: null
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Détection d'un champ de numérotation de page en en-tête/pied de page .docx, si
+    document multi-pages.
+  correspondance_wcag_rgaa: null
+- id: MP17
+  numero_ordre: 56
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: Avez-vous mis le logo "facile à lire " sur la couverture de votre document Facile à lire et à
+    comprendre ?
+  aide: Le logo est indispensable pour repérer rapidement un document Facile à Lire et à comprendre.
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: humaine
+  automatisable_mvp: false
+  methode_verification: Présence du logo « facile à lire » en couverture — nécessite une analyse visuelle,
+    hors périmètre MVP.
+  correspondance_wcag_rgaa: null
+- id: MP18
+  numero_ordre: 57
+  categorie: MP
+  categorie_libelle: Mise en page
+  texte: L’interlignage doit être au moins de 1,5, cette règle est‑elle respectée ?
+  aide: null
+  priorite: +
+  priorite_libelle: importante
+  poids: 2
+  pas_concerne_autorise: false
+  famille: deterministe
+  automatisable_mvp: true
+  methode_verification: Interlignage >= 1.5 — métadonnées .docx.
+  correspondance_wcag_rgaa: 'Correspondance partielle WCAG : SC 1.4.8 et 1.4.12 (WCAG 2.1) RGAA : 10.12'
